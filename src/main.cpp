@@ -11,8 +11,8 @@ void drive(int a, int b, int c, int d, int e)
   delay(e);
 }
 
-void forward(int e) { drive(LOW, HIGH, LOW, HIGH, e); }
-void backward(int e) { drive(HIGH, LOW, HIGH, LOW, e); }
+void forward(int e) { drive(HIGH, LOW, LOW, HIGH, e); }
+void backward(int e) { drive(LOW, HIGH, HIGH, LOW, e); }
 void turnRight(int e) { drive(HIGH, LOW, LOW, LOW, e); }
 void turnLeft(int e) { drive(LOW, LOW, LOW, HIGH, e); }
 void stop(int e) { drive(LOW, LOW, LOW, LOW, e); }
@@ -28,8 +28,11 @@ void setup()
 void loop()
 {
   forward(2000);
+  stop(1000);
   backward(2000);
-
+  stop(1000);
   turnLeft(2000);
+  stop(1000);
   turnRight(2000);
+  stop(1000);
 }
