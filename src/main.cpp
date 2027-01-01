@@ -2,6 +2,7 @@
 
 int IN1 = 4, IN2 = 5, IN3 = 6, IN4 = 7;
 int TRIG = 8, ECHO = 9;
+int ENA = 15, ENB = 16;
 
 void drive(int a, int b, int c, int d, int e)
 {
@@ -44,6 +45,13 @@ void setup()
   pinMode(IN4, OUTPUT);
   pinMode(TRIG, OUTPUT);
   pinMode(ECHO, INPUT);
+
+  // Pulse Width Modulation
+  pinMode(ENA, OUTPUT);
+  pinMode(ENB, OUTPUT);
+  analogWrite(ENA, 180); // The scale is 0 - 255
+  analogWrite(ENB, 180);
+
   delay(3000); // 3 seconds to keep the rover down
 }
 
