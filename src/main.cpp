@@ -1,7 +1,7 @@
 #include <Arduino.h>
 
 int IN1 = 4, IN2 = 5, IN3 = 6, IN4 = 7;
-int TRIG = 8, ECHO = 9;
+int TRIG = 8, ECHO = 1;
 int ENA = 15, ENB = 16;
 
 void drive(int a, int b, int c, int d, int e)
